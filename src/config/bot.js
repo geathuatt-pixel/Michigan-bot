@@ -23,8 +23,8 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Custom Status", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
+        name: "Officer Bot 2.0", // required by Discord API, not shown in the client
+        state: "Officer Bot",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
@@ -54,38 +54,6 @@ export const botConfig = {
     // Supports both slash commands and prefix commands.
     prefix: process.env.PREFIX || "!",
   },
-
-  // =========================
-  // APPLICATIONS SYSTEM
-  // =========================
-  applications: {
-    // Default questions shown when someone fills out an application.
-    defaultQuestions: [
-      { question: "What is your name?", required: true },
-      { question: "How old are you?", required: true },
-      { question: "Why do you want to join?", required: true },
-    ],
-
-    // Embed colors by application status.
-    statusColors: {
-      pending: "#FFA500",
-      approved: "#00FF00",
-      denied: "#FF0000",
-    },
-
-    // How long users must wait before submitting another application (hours).
-    applicationCooldown: 24,
-
-    // Auto-delete denied applications after this many days.
-    deleteDeniedAfter: 7,
-
-    // Auto-delete approved applications after this many days.
-    deleteApprovedAfter: 30,
-
-    // Role IDs allowed to manage applications.
-    managerRoles: [], // Will be populated from environment or database
-  },
-
   // =========================
   // EMBED COLORS & BRANDING
   // =========================
@@ -117,8 +85,8 @@ export const botConfig = {
 
       // Feature-specific colors.
       giveaway: {
-        active: "#57F287",
-        ended: "#ED4245",
+        active: "#FFFF00",
+        ended: "#FF0000",
       },
       ticket: {
         open: "#57F287",
@@ -252,10 +220,10 @@ export const botConfig = {
     defaultPriority: "none",
 
     // Category ID where closed tickets are archived.
-    archiveCategory: null,
+    archiveCategory: #🎟️・transcripts,
 
     // Channel ID where ticket logs are sent.
-    logChannel: null,
+    logChannel: #🎟️・transcripts,
   },
 
   // =========================
