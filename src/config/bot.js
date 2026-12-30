@@ -23,9 +23,9 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Officer Bot 2.0", // required by Discord API, not shown in the client
-        state: "Officer Bot",     // this is what people actually see
-        type: 2,               // Custom
+        name: "Custom Status", // required by Discord API, not shown in the client
+        state: "stalking",     // this is what people actually see
+        type: 4,               // Custom
       },
     ],
   },
@@ -54,7 +54,7 @@ export const botConfig = {
     // Supports both slash commands and prefix commands.
     prefix: process.env.PREFIX || "!",
   },
-  
+
   // =========================
   // APPLICATIONS SYSTEM
   // =========================
@@ -85,7 +85,7 @@ export const botConfig = {
     // Role IDs allowed to manage applications.
     managerRoles: [], // Will be populated from environment or database
   },
-  
+
   // =========================
   // EMBED COLORS & BRANDING
   // =========================
@@ -117,8 +117,8 @@ export const botConfig = {
 
       // Feature-specific colors.
       giveaway: {
-        active: "#FFFF00",
-        ended: "#FF0000",
+        active: "#57F287",
+        ended: "#ED4245",
       },
       ticket: {
         open: "#57F287",
@@ -141,7 +141,7 @@ export const botConfig = {
     },
     footer: {
       // Default footer text used in bot embeds.
-      text: "MSBRP BOT",
+      text: "Titan Bot",
       // Footer icon URL (null = no icon).
       icon: null,
     },
@@ -252,10 +252,10 @@ export const botConfig = {
     defaultPriority: "none",
 
     // Category ID where closed tickets are archived.
-    archiveCategory: #🎟️・transcripts,
+    archiveCategory: null,
 
     // Channel ID where ticket logs are sent.
-    logChannel: #🎟️・transcripts,
+    logChannel: null,
   },
 
   // =========================
