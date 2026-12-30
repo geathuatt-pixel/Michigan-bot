@@ -25,7 +25,7 @@ export const botConfig = {
       {
         name: "Officer Bot 2.0", // required by Discord API, not shown in the client
         state: "Officer Bot",     // this is what people actually see
-        type: 4,               // Custom
+        type: 2,               // Custom
       },
     ],
   },
@@ -54,6 +54,7 @@ export const botConfig = {
     // Supports both slash commands and prefix commands.
     prefix: process.env.PREFIX || "!",
   },
+  
   // =========================
   // APPLICATIONS SYSTEM
   // =========================
@@ -84,6 +85,7 @@ export const botConfig = {
     // Role IDs allowed to manage applications.
     managerRoles: [], // Will be populated from environment or database
   },
+  
   // =========================
   // EMBED COLORS & BRANDING
   // =========================
@@ -139,7 +141,7 @@ export const botConfig = {
     },
     footer: {
       // Default footer text used in bot embeds.
-      text: "Titan Bot",
+      text: "MSBRP BOT",
       // Footer icon URL (null = no icon).
       icon: null,
     },
